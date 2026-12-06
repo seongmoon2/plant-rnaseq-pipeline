@@ -51,11 +51,12 @@ runs = []
 for srr in c.columns:
     s = star(srr)
     fp = json.load(open(f"{out_dir}/{srr}/fastp.json"))
-    log = open(f"{out_dir}/{srr}/run.log").read()
+    # run.log is appended across attempts: use the last layout line only (as count_sample.sh does)
+    lay = [l for l in open(f"{out_dir}/{srr}/run.log") if "layout:" in l]
     md = meta.get(srr, dict(gsm=srr, stress=""))
     runs.append(dict(
         srr=srr, gsm=md["gsm"], gse=study, stress=md["stress"],
-        layout="paired" if "layout: paired" in log else "single", strand=strand_of.get(srr, strand),
+        layout="paired" if lay and "layout: paired" in lay[-1] else "single", strand=strand_of.get(srr, strand),
         reads_raw=fp["summary"]["before_filtering"]["total_reads"],
         reads_after_fastp=fp["summary"]["after_filtering"]["total_reads"],
         star_input=int(s["Number of input reads"]),
