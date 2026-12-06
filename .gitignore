@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# data and outputs are not part of the repository
+work/
+ref/
+results/
+metadata/run_info.tsv
+metadata/.lock
+*.sra
+*.fastq.gz
+*.fq.gz
+*.bam

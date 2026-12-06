@@ -1,0 +1,536 @@
+run	gse	gsm	category	reason
+SRR12076850	GSE153103	GSM4634106	species	not A. thaliana: Marchantia polymorpha
+SRR12076899	GSE153103	GSM4634139	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076903	GSE153103	GSM4634141	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076908	GSE153103	GSM4634144	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076910	GSE153103	GSM4634145	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076925	GSE153103	GSM4634156	species	not A. thaliana: Marchantia polymorpha
+SRR12076848	GSE153103	GSM4634105	species	not A. thaliana: Marchantia polymorpha
+SRR12076852	GSE153103	GSM4634107	species	not A. thaliana: Marchantia polymorpha
+SRR12076853	GSE153103	GSM4634107	species	not A. thaliana: Marchantia polymorpha
+SRR12076857	GSE153103	GSM4634109	species	not A. thaliana: Marchantia polymorpha
+SRR12076864	GSE153103	GSM4634113	species	not A. thaliana: Marchantia polymorpha
+SRR12076865	GSE153103	GSM4634113	species	not A. thaliana: Marchantia polymorpha
+SRR12076867	GSE153103	GSM4634114	species	not A. thaliana: Marchantia polymorpha
+SRR12076869	GSE153103	GSM4634115	species	not A. thaliana: Marchantia polymorpha
+SRR12076872	GSE153103	GSM4634117	species	not A. thaliana: Marchantia polymorpha
+SRR12076876	GSE153103	GSM4634119	species	not A. thaliana: Marchantia polymorpha
+SRR12076877	GSE153103	GSM4634119	species	not A. thaliana: Marchantia polymorpha
+SRR12076878	GSE153103	GSM4634120	species	not A. thaliana: Marchantia polymorpha
+SRR12076906	GSE153103	GSM4634143	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076915	GSE153103	GSM4634147	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076917	GSE153103	GSM4634148	species	not A. thaliana: Marchantia polymorpha
+SRR12076919	GSE153103	GSM4634150	species	not A. thaliana: Marchantia polymorpha
+SRR12076924	GSE153103	GSM4634155	species	not A. thaliana: Marchantia polymorpha
+SRR12076849	GSE153103	GSM4634105	species	not A. thaliana: Marchantia polymorpha
+SRR12076851	GSE153103	GSM4634106	species	not A. thaliana: Marchantia polymorpha
+SRR12076860	GSE153103	GSM4634111	species	not A. thaliana: Marchantia polymorpha
+SRR12076861	GSE153103	GSM4634111	species	not A. thaliana: Marchantia polymorpha
+SRR12076871	GSE153103	GSM4634116	species	not A. thaliana: Marchantia polymorpha
+SRR12076873	GSE153103	GSM4634117	species	not A. thaliana: Marchantia polymorpha
+SRR12076898	GSE153103	GSM4634139	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076900	GSE153103	GSM4634140	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076911	GSE153103	GSM4634145	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076912	GSE153103	GSM4634146	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076914	GSE153103	GSM4634146	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076920	GSE153103	GSM4634151	species	not A. thaliana: Marchantia polymorpha
+SRR12076921	GSE153103	GSM4634152	species	not A. thaliana: Marchantia polymorpha
+SRR12076923	GSE153103	GSM4634154	species	not A. thaliana: Marchantia polymorpha
+SRR12076927	GSE153103	GSM4634158	species	not A. thaliana: Marchantia polymorpha
+SRR12076854	GSE153103	GSM4634108	species	not A. thaliana: Marchantia polymorpha
+SRR12076858	GSE153103	GSM4634110	species	not A. thaliana: Marchantia polymorpha
+SRR12076859	GSE153103	GSM4634110	species	not A. thaliana: Marchantia polymorpha
+SRR12076862	GSE153103	GSM4634112	species	not A. thaliana: Marchantia polymorpha
+SRR12076863	GSE153103	GSM4634112	species	not A. thaliana: Marchantia polymorpha
+SRR12076868	GSE153103	GSM4634115	species	not A. thaliana: Marchantia polymorpha
+SRR12076879	GSE153103	GSM4634120	species	not A. thaliana: Marchantia polymorpha
+SRR12076901	GSE153103	GSM4634140	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076902	GSE153103	GSM4634141	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076909	GSE153103	GSM4634144	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076916	GSE153103	GSM4634147	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076922	GSE153103	GSM4634153	species	not A. thaliana: Marchantia polymorpha
+SRR12076855	GSE153103	GSM4634108	species	not A. thaliana: Marchantia polymorpha
+SRR12076856	GSE153103	GSM4634109	species	not A. thaliana: Marchantia polymorpha
+SRR12076866	GSE153103	GSM4634114	species	not A. thaliana: Marchantia polymorpha
+SRR12076870	GSE153103	GSM4634116	species	not A. thaliana: Marchantia polymorpha
+SRR12076874	GSE153103	GSM4634118	species	not A. thaliana: Marchantia polymorpha
+SRR12076875	GSE153103	GSM4634118	species	not A. thaliana: Marchantia polymorpha
+SRR12076904	GSE153103	GSM4634142	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076905	GSE153103	GSM4634142	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076907	GSE153103	GSM4634143	species	not A. thaliana: Oryza sativa Japonica Group
+SRR12076918	GSE153103	GSM4634149	species	not A. thaliana: Marchantia polymorpha
+SRR12076926	GSE153103	GSM4634157	species	not A. thaliana: Marchantia polymorpha
+SRR18506220	GSE199590	GSM5975593	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506222	GSE199590	GSM5975591	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506225	GSE199590	GSM5975588	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506226	GSE199590	GSM5975587	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506246	GSE199590	GSM5975567	species	not A. thaliana: Marchantia polymorpha
+SRR18506254	GSE199590	GSM5975559	species	not A. thaliana: Marchantia polymorpha
+SRR18506263	GSE199590	GSM5975552	species	not A. thaliana: Marchantia polymorpha
+SRR18506268	GSE199590	GSM5975547	species	not A. thaliana: Marchantia polymorpha
+SRR18506274	GSE199590	GSM5975543	species	not A. thaliana: Marchantia polymorpha
+SRR18506278	GSE199590	GSM5975539	species	not A. thaliana: Marchantia polymorpha
+SRR18506279	GSE199590	GSM5975538	species	not A. thaliana: Marchantia polymorpha
+SRR18506281	GSE199590	GSM5975536	species	not A. thaliana: Marchantia polymorpha
+SRR18506284	GSE199590	GSM5975534	species	not A. thaliana: Marchantia polymorpha
+SRR18506287	GSE199590	GSM5975531	species	not A. thaliana: Marchantia polymorpha
+SRR18506288	GSE199590	GSM5975531	species	not A. thaliana: Marchantia polymorpha
+SRR18506292	GSE199590	GSM5975527	species	not A. thaliana: Marchantia polymorpha
+SRR18506296	GSE199590	GSM5975523	species	not A. thaliana: Marchantia polymorpha
+SRR18506231	GSE199590	GSM5975582	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506234	GSE199590	GSM5975579	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506236	GSE199590	GSM5975577	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506241	GSE199590	GSM5975572	species	not A. thaliana: Marchantia polymorpha
+SRR18506250	GSE199590	GSM5975563	species	not A. thaliana: Marchantia polymorpha
+SRR18506251	GSE199590	GSM5975562	species	not A. thaliana: Marchantia polymorpha
+SRR18506255	GSE199590	GSM5975558	species	not A. thaliana: Marchantia polymorpha
+SRR18506265	GSE199590	GSM5975550	species	not A. thaliana: Marchantia polymorpha
+SRR18506270	GSE199590	GSM5975546	species	not A. thaliana: Marchantia polymorpha
+SRR18506272	GSE199590	GSM5975544	species	not A. thaliana: Marchantia polymorpha
+SRR18506283	GSE199590	GSM5975534	species	not A. thaliana: Marchantia polymorpha
+SRR18506291	GSE199590	GSM5975528	species	not A. thaliana: Marchantia polymorpha
+SRR18506293	GSE199590	GSM5975526	species	not A. thaliana: Marchantia polymorpha
+SRR18506219	GSE199590	GSM5975594	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506229	GSE199590	GSM5975584	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506232	GSE199590	GSM5975581	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506233	GSE199590	GSM5975580	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506237	GSE199590	GSM5975576	species	not A. thaliana: Marchantia polymorpha
+SRR18506243	GSE199590	GSM5975570	species	not A. thaliana: Marchantia polymorpha
+SRR18506244	GSE199590	GSM5975569	species	not A. thaliana: Marchantia polymorpha
+SRR18506245	GSE199590	GSM5975568	species	not A. thaliana: Marchantia polymorpha
+SRR18506248	GSE199590	GSM5975565	species	not A. thaliana: Marchantia polymorpha
+SRR18506249	GSE199590	GSM5975564	species	not A. thaliana: Marchantia polymorpha
+SRR18506256	GSE199590	GSM5975558	species	not A. thaliana: Marchantia polymorpha
+SRR18506258	GSE199590	GSM5975556	species	not A. thaliana: Marchantia polymorpha
+SRR18506259	GSE199590	GSM5975555	species	not A. thaliana: Marchantia polymorpha
+SRR18506260	GSE199590	GSM5975555	species	not A. thaliana: Marchantia polymorpha
+SRR18506261	GSE199590	GSM5975554	species	not A. thaliana: Marchantia polymorpha
+SRR18506271	GSE199590	GSM5975545	species	not A. thaliana: Marchantia polymorpha
+SRR18506289	GSE199590	GSM5975530	species	not A. thaliana: Marchantia polymorpha
+SRR18506294	GSE199590	GSM5975525	species	not A. thaliana: Marchantia polymorpha
+SRR18506295	GSE199590	GSM5975524	species	not A. thaliana: Marchantia polymorpha
+SRR18506223	GSE199590	GSM5975590	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506227	GSE199590	GSM5975586	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506228	GSE199590	GSM5975585	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506235	GSE199590	GSM5975578	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506238	GSE199590	GSM5975575	species	not A. thaliana: Marchantia polymorpha
+SRR18506252	GSE199590	GSM5975561	species	not A. thaliana: Marchantia polymorpha
+SRR18506257	GSE199590	GSM5975557	species	not A. thaliana: Marchantia polymorpha
+SRR18506264	GSE199590	GSM5975551	species	not A. thaliana: Marchantia polymorpha
+SRR18506266	GSE199590	GSM5975549	species	not A. thaliana: Marchantia polymorpha
+SRR18506286	GSE199590	GSM5975532	species	not A. thaliana: Marchantia polymorpha
+SRR18506221	GSE199590	GSM5975592	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506224	GSE199590	GSM5975589	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506230	GSE199590	GSM5975583	species	not A. thaliana: Oryza sativa Japonica Group
+SRR18506239	GSE199590	GSM5975574	species	not A. thaliana: Marchantia polymorpha
+SRR18506240	GSE199590	GSM5975573	species	not A. thaliana: Marchantia polymorpha
+SRR18506242	GSE199590	GSM5975571	species	not A. thaliana: Marchantia polymorpha
+SRR18506247	GSE199590	GSM5975566	species	not A. thaliana: Marchantia polymorpha
+SRR18506253	GSE199590	GSM5975560	species	not A. thaliana: Marchantia polymorpha
+SRR18506262	GSE199590	GSM5975553	species	not A. thaliana: Marchantia polymorpha
+SRR18506267	GSE199590	GSM5975548	species	not A. thaliana: Marchantia polymorpha
+SRR18506269	GSE199590	GSM5975546	species	not A. thaliana: Marchantia polymorpha
+SRR18506273	GSE199590	GSM5975543	species	not A. thaliana: Marchantia polymorpha
+SRR18506275	GSE199590	GSM5975542	species	not A. thaliana: Marchantia polymorpha
+SRR18506276	GSE199590	GSM5975541	species	not A. thaliana: Marchantia polymorpha
+SRR18506277	GSE199590	GSM5975540	species	not A. thaliana: Marchantia polymorpha
+SRR18506280	GSE199590	GSM5975537	species	not A. thaliana: Marchantia polymorpha
+SRR18506282	GSE199590	GSM5975535	species	not A. thaliana: Marchantia polymorpha
+SRR18506285	GSE199590	GSM5975533	species	not A. thaliana: Marchantia polymorpha
+SRR18506290	GSE199590	GSM5975529	species	not A. thaliana: Marchantia polymorpha
+SRR15881473	GSE184056	GSM5576930	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR15881475	GSE184056	GSM5576932	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR15881472	GSE184056	GSM5576929	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR15881474	GSE184056	GSM5576931	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645638	GSE193804	GSM5821729	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645651	GSE193804	GSM5821716	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645652	GSE193804	GSM5821715	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645657	GSE193804	GSM5821710	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645640	GSE193804	GSM5821727	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645656	GSE193804	GSM5821711	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645644	GSE193804	GSM5821723	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645645	GSE193804	GSM5821722	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645646	GSE193804	GSM5821721	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645658	GSE193804	GSM5821709	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645639	GSE193804	GSM5821728	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR17645650	GSE193804	GSM5821717	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688210	GSE206292	GSM6249981	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688211	GSE206292	GSM6249980	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688208	GSE206292	GSM6249983	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688209	GSE206292	GSM6249982	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688212	GSE206292	GSM6249979	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688207	GSE206292	GSM6249984	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688205	GSE206292	GSM6249986	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR19688206	GSE206292	GSM6249985	polysome	polysome library (ribosome-bound mRNA only): measures something different from standard mRNA-seq
+SRR2033959	GSE69077	GSM1692586	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2033956	GSE69077	GSM1692583	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2033954	GSE69077	GSM1692581	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2033958	GSE69077	GSM1692585	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2033955	GSE69077	GSM1692582	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2033957	GSE69077	GSM1692584	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2039795	GSE81496	GSM1695578	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2039796	GSE81496	GSM1695579	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2039797	GSE81496	GSM1695580	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2039799	GSE81496	GSM1695582	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR2039798	GSE81496	GSM1695581	species	not A. thaliana: Arabidopsis lyrata subsp. lyrata
+SRR32425872	GSE290176	GSM8807645	species	not A. thaliana: Marchantia polymorpha
+SRR32425877	GSE290176	GSM8807642	species	not A. thaliana: Marchantia polymorpha
+SRR32425891	GSE290176	GSM8807635	species	not A. thaliana: Marchantia polymorpha
+SRR32425894	GSE290176	GSM8807633	species	not A. thaliana: Marchantia polymorpha
+SRR32425899	GSE290176	GSM8807628	species	not A. thaliana: Marchantia polymorpha
+SRR32425910	GSE290176	GSM8807617	species	not A. thaliana: Marchantia polymorpha
+SRR32425883	GSE290176	GSM8807639	species	not A. thaliana: Marchantia polymorpha
+SRR32425897	GSE290176	GSM8807630	species	not A. thaliana: Marchantia polymorpha
+SRR32425900	GSE290176	GSM8807627	species	not A. thaliana: Marchantia polymorpha
+SRR32425901	GSE290176	GSM8807626	species	not A. thaliana: Marchantia polymorpha
+SRR32425904	GSE290176	GSM8807623	species	not A. thaliana: Marchantia polymorpha
+SRR32425909	GSE290176	GSM8807618	species	not A. thaliana: Marchantia polymorpha
+SRR32425875	GSE290176	GSM8807643	species	not A. thaliana: Marchantia polymorpha
+SRR32425887	GSE290176	GSM8807637	species	not A. thaliana: Marchantia polymorpha
+SRR32425893	GSE290176	GSM8807634	species	not A. thaliana: Marchantia polymorpha
+SRR32425895	GSE290176	GSM8807632	species	not A. thaliana: Marchantia polymorpha
+SRR32425903	GSE290176	GSM8807624	species	not A. thaliana: Marchantia polymorpha
+SRR32425905	GSE290176	GSM8807622	species	not A. thaliana: Marchantia polymorpha
+SRR32425870	GSE290176	GSM8807647	species	not A. thaliana: Marchantia polymorpha
+SRR32425879	GSE290176	GSM8807641	species	not A. thaliana: Marchantia polymorpha
+SRR32425885	GSE290176	GSM8807638	species	not A. thaliana: Marchantia polymorpha
+SRR32425889	GSE290176	GSM8807636	species	not A. thaliana: Marchantia polymorpha
+SRR32425898	GSE290176	GSM8807629	species	not A. thaliana: Marchantia polymorpha
+SRR32425906	GSE290176	GSM8807621	species	not A. thaliana: Marchantia polymorpha
+SRR32425907	GSE290176	GSM8807620	species	not A. thaliana: Marchantia polymorpha
+SRR32425913	GSE290176	GSM8807614	species	not A. thaliana: Marchantia polymorpha
+SRR32425871	GSE290176	GSM8807646	species	not A. thaliana: Marchantia polymorpha
+SRR32425873	GSE290176	GSM8807644	species	not A. thaliana: Marchantia polymorpha
+SRR32425881	GSE290176	GSM8807640	species	not A. thaliana: Marchantia polymorpha
+SRR32425896	GSE290176	GSM8807631	species	not A. thaliana: Marchantia polymorpha
+SRR32425902	GSE290176	GSM8807625	species	not A. thaliana: Marchantia polymorpha
+SRR32425908	GSE290176	GSM8807619	species	not A. thaliana: Marchantia polymorpha
+SRR32425911	GSE290176	GSM8807616	species	not A. thaliana: Marchantia polymorpha
+SRR32425912	GSE290176	GSM8807615	species	not A. thaliana: Marchantia polymorpha
+SRR32425914	GSE290176	GSM8807613	species	not A. thaliana: Marchantia polymorpha
+SRR32425915	GSE290176	GSM8807612	species	not A. thaliana: Marchantia polymorpha
+SRR14765659	GSE176434	GSM5365474	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765660	GSE176434	GSM5365475	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765661	GSE176434	GSM5365476	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765662	GSE176434	GSM5365477	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765663	GSE176434	GSM5365478	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765664	GSE176434	GSM5365479	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765665	GSE176434	GSM5365480	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765666	GSE176434	GSM5365481	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765667	GSE176434	GSM5365482	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765668	GSE176434	GSM5365483	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765669	GSE176434	GSM5365484	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR14765670	GSE176434	GSM5365485	allow	organism registered only to genus (Arabidopsis, taxid 3701); the paper's Methods state 'Columbia ecotype of Arabidopsis thaliana' (PMC10442049) and the GSM genotype is Col-0
+SRR6427368	GSE108610	GSM2906492	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6427369	GSE108610	GSM2906493	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6427371	GSE108610	GSM2906495	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6427370	GSE108610	GSM2906494	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6427372	GSE108610	GSM2906496	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6427373	GSE108610	GSM2906497	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6427374	GSE108610	GSM2906498	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6427375	GSE108610	GSM2906499	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048931	GSE103964	GSM2786978	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048926	GSE103964	GSM2786976	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048929	GSE103964	GSM2786977	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048930	GSE103964	GSM2786978	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048932	GSE103964	GSM2786979	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048927	GSE103964	GSM2786976	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048933	GSE103964	GSM2786979	non_illumina	non-Illumina platform: BGISEQ-500
+SRR6048928	GSE103964	GSM2786977	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120408	GSE180004	GSM5444722	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120405	GSE180004	GSM5444719	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120410	GSE180004	GSM5444724	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120411	GSE180004	GSM5444725	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120414	GSE180004	GSM5444728	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120416	GSE180004	GSM5444730	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120418	GSE180004	GSM5444732	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120402	GSE180004	GSM5444716	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120404	GSE180004	GSM5444718	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120409	GSE180004	GSM5444723	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120413	GSE180004	GSM5444727	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120415	GSE180004	GSM5444729	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120417	GSE180004	GSM5444731	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120419	GSE180004	GSM5444733	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120406	GSE180004	GSM5444720	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120407	GSE180004	GSM5444721	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120420	GSE180004	GSM5444734	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120422	GSE180004	GSM5444736	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120424	GSE180004	GSM5444738	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120425	GSE180004	GSM5444739	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120403	GSE180004	GSM5444717	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120412	GSE180004	GSM5444726	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120421	GSE180004	GSM5444735	non_illumina	non-Illumina platform: BGISEQ-500
+SRR15120423	GSE180004	GSM5444737	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367722	GSE124328	GSM3529631	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367727	GSE124328	GSM3529636	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367728	GSE124328	GSM3529637	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367731	GSE124328	GSM3529640	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367735	GSE124328	GSM3529644	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367739	GSE124328	GSM3529648	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367742	GSE124328	GSM3529651	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367745	GSE124328	GSM3529654	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367747	GSE124328	GSM3529656	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367752	GSE124328	GSM3529661	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367756	GSE124328	GSM3529665	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367721	GSE124328	GSM3529630	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367726	GSE124328	GSM3529635	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367741	GSE124328	GSM3529650	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367750	GSE124328	GSM3529659	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367751	GSE124328	GSM3529660	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367723	GSE124328	GSM3529632	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367730	GSE124328	GSM3529639	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367732	GSE124328	GSM3529641	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367733	GSE124328	GSM3529642	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367734	GSE124328	GSM3529643	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367740	GSE124328	GSM3529649	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367746	GSE124328	GSM3529655	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367754	GSE124328	GSM3529663	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367724	GSE124328	GSM3529633	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367725	GSE124328	GSM3529634	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367729	GSE124328	GSM3529638	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367743	GSE124328	GSM3529652	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367748	GSE124328	GSM3529657	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367749	GSE124328	GSM3529658	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367755	GSE124328	GSM3529664	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367736	GSE124328	GSM3529645	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367737	GSE124328	GSM3529646	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367738	GSE124328	GSM3529647	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367744	GSE124328	GSM3529653	non_illumina	non-Illumina platform: BGISEQ-500
+SRR8367753	GSE124328	GSM3529662	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181662	GSE162507	GSM4953100	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181663	GSE162507	GSM4953101	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181660	GSE162507	GSM4953098	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181658	GSE162507	GSM4953096	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181661	GSE162507	GSM4953099	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181664	GSE162507	GSM4953102	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181670	GSE162507	GSM4953108	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181665	GSE162507	GSM4953103	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181666	GSE162507	GSM4953104	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181668	GSE162507	GSM4953106	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181669	GSE162507	GSM4953107	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181657	GSE162507	GSM4953095	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181659	GSE162507	GSM4953097	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13181667	GSE162507	GSM4953105	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882798	GSE196111	GSM5860216	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882803	GSE196111	GSM5860211	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882808	GSE196111	GSM5860206	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882812	GSE196111	GSM5860202	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882820	GSE196111	GSM5860194	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882822	GSE196111	GSM5860192	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882828	GSE196111	GSM5860186	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882796	GSE196111	GSM5860218	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882799	GSE196111	GSM5860215	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882805	GSE196111	GSM5860209	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882807	GSE196111	GSM5860207	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882813	GSE196111	GSM5860201	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882823	GSE196111	GSM5860191	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882829	GSE196111	GSM5860185	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882830	GSE196111	GSM5860184	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882797	GSE196111	GSM5860217	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882800	GSE196111	GSM5860214	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882815	GSE196111	GSM5860199	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882817	GSE196111	GSM5860197	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882818	GSE196111	GSM5860196	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882821	GSE196111	GSM5860193	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882802	GSE196111	GSM5860212	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882806	GSE196111	GSM5860208	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882814	GSE196111	GSM5860200	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882816	GSE196111	GSM5860198	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882826	GSE196111	GSM5860188	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882827	GSE196111	GSM5860187	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882831	GSE196111	GSM5860183	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882801	GSE196111	GSM5860213	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882804	GSE196111	GSM5860210	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882809	GSE196111	GSM5860205	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882810	GSE196111	GSM5860204	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882811	GSE196111	GSM5860203	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882819	GSE196111	GSM5860195	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882824	GSE196111	GSM5860190	non_illumina	non-Illumina platform: BGISEQ-500
+SRR17882825	GSE196111	GSM5860189	non_illumina	non-Illumina platform: BGISEQ-500
+SRR23036683	GSE222547	GSM6925807	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036690	GSE222547	GSM6925800	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036684	GSE222547	GSM6925806	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036686	GSE222547	GSM6925804	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036687	GSE222547	GSM6925803	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036699	GSE222547	GSM6925791	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036685	GSE222547	GSM6925805	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036691	GSE222547	GSM6925799	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036692	GSE222547	GSM6925798	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036697	GSE222547	GSM6925793	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036698	GSE222547	GSM6925792	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036688	GSE222547	GSM6925802	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036693	GSE222547	GSM6925797	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036694	GSE222547	GSM6925796	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036696	GSE222547	GSM6925794	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036689	GSE222547	GSM6925801	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR23036695	GSE222547	GSM6925795	non_illumina	non-Illumina platform: DNBSEQ-T7
+SRR29442608	GSE270059	GSM8333864	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442614	GSE270059	GSM8333858	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442610	GSE270059	GSM8333862	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442613	GSE270059	GSM8333859	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442609	GSE270059	GSM8333863	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442611	GSE270059	GSM8333861	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442612	GSE270059	GSM8333860	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442615	GSE270059	GSM8333857	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR29442616	GSE270059	GSM8333856	non_illumina	non-Illumina platform: DNBSEQ-G50
+SRR24487497	GSE232094	GSM7312058	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487499	GSE232094	GSM7312056	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487505	GSE232094	GSM7312050	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487510	GSE232094	GSM7312045	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487511	GSE232094	GSM7312044	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487512	GSE232094	GSM7312043	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487513	GSE232094	GSM7312042	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487517	GSE232094	GSM7312038	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487519	GSE232094	GSM7312036	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487523	GSE232094	GSM7312032	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487525	GSE232094	GSM7312028	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487490	GSE232094	GSM7312065	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487492	GSE232094	GSM7312063	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487494	GSE232094	GSM7312061	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487498	GSE232094	GSM7312057	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487500	GSE232094	GSM7312055	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487501	GSE232094	GSM7312054	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487506	GSE232094	GSM7312049	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487508	GSE232094	GSM7312047	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487514	GSE232094	GSM7312041	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487504	GSE232094	GSM7312051	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487509	GSE232094	GSM7312046	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487515	GSE232094	GSM7312040	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487518	GSE232094	GSM7312037	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487521	GSE232094	GSM7312034	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487524	GSE232094	GSM7312030	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487491	GSE232094	GSM7312064	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487493	GSE232094	GSM7312062	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487496	GSE232094	GSM7312059	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487503	GSE232094	GSM7312052	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487516	GSE232094	GSM7312039	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487495	GSE232094	GSM7312060	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487502	GSE232094	GSM7312053	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487507	GSE232094	GSM7312048	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487520	GSE232094	GSM7312035	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR24487522	GSE232094	GSM7312033	non_illumina	non-Illumina platform: DNBSEQ-G400
+SRR13176134	GSE162434	GSM4951981	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176138	GSE162434	GSM4951985	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176143	GSE162434	GSM4951990	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176144	GSE162434	GSM4951991	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176149	GSE162434	GSM4951996	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176156	GSE162434	GSM4952003	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176157	GSE162434	GSM4952004	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176162	GSE162434	GSM4952009	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176164	GSE162434	GSM4952011	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176165	GSE162434	GSM4952012	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176173	GSE162434	GSM4952020	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176126	GSE162434	GSM4951973	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176128	GSE162434	GSM4951975	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176131	GSE162434	GSM4951978	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176132	GSE162434	GSM4951979	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176135	GSE162434	GSM4951982	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176141	GSE162434	GSM4951988	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176142	GSE162434	GSM4951989	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176145	GSE162434	GSM4951992	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176146	GSE162434	GSM4951993	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176158	GSE162434	GSM4952005	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176127	GSE162434	GSM4951974	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176160	GSE162434	GSM4952007	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176161	GSE162434	GSM4952008	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176129	GSE162434	GSM4951976	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176167	GSE162434	GSM4952014	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176150	GSE162434	GSM4951997	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176169	GSE162434	GSM4952016	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176151	GSE162434	GSM4951998	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176153	GSE162434	GSM4952000	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176171	GSE162434	GSM4952018	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176159	GSE162434	GSM4952006	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176172	GSE162434	GSM4952019	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176163	GSE162434	GSM4952010	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176166	GSE162434	GSM4952013	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176130	GSE162434	GSM4951977	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176136	GSE162434	GSM4951983	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176139	GSE162434	GSM4951986	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176147	GSE162434	GSM4951994	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176148	GSE162434	GSM4951995	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176152	GSE162434	GSM4951999	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176154	GSE162434	GSM4952001	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176133	GSE162434	GSM4951980	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176137	GSE162434	GSM4951984	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176140	GSE162434	GSM4951987	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176155	GSE162434	GSM4952002	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176168	GSE162434	GSM4952015	non_illumina	non-Illumina platform: BGISEQ-500
+SRR13176170	GSE162434	GSM4952017	non_illumina	non-Illumina platform: BGISEQ-500
+ERR1588865	ERP016867		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR1588899	ERP016867		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR1589002	ERP016867		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR12165318	ERP152920		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR12165319	ERP152920		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR12165320	ERP152920		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR12165321	ERP152920		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR12165322	ERP152920		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+ERR12165323	ERP152920		allow	NCBI runinfo spots=0 and avgLength=0 (not loaded at NCBI); FASTQ and read_count available at ENA, so the length filter does not apply
+SRR29972695	SRP522017	SRX25454054	abnormal_reads	abnormal NCBI read statistics (e.g. SRR29972715: 81 reads, mean length 3.6 Mbp; all 6 runs < 180,000 reads): not short-read RNA-seq
+SRR29972714	SRP522017	SRX25454035	abnormal_reads	abnormal NCBI read statistics (e.g. SRR29972715: 81 reads, mean length 3.6 Mbp; all 6 runs < 180,000 reads): not short-read RNA-seq
+SRR29972715	SRP522017	SRX25454034	abnormal_reads	abnormal NCBI read statistics (e.g. SRR29972715: 81 reads, mean length 3.6 Mbp; all 6 runs < 180,000 reads): not short-read RNA-seq
+SRR29972716	SRP522017	SRX25454033	abnormal_reads	abnormal NCBI read statistics (e.g. SRR29972715: 81 reads, mean length 3.6 Mbp; all 6 runs < 180,000 reads): not short-read RNA-seq
+SRR29972717	SRP522017	SRX25454032	abnormal_reads	abnormal NCBI read statistics (e.g. SRR29972715: 81 reads, mean length 3.6 Mbp; all 6 runs < 180,000 reads): not short-read RNA-seq
+SRR29972725	SRP522017	SRX25454024	abnormal_reads	abnormal NCBI read statistics (e.g. SRR29972715: 81 reads, mean length 3.6 Mbp; all 6 runs < 180,000 reads): not short-read RNA-seq
+SRR25003865	SRP445476	SRX20759498	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003867	SRP445476	SRX20759496	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003866	SRP445476	SRX20759497	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003869	SRP445476	SRX20759494	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003870	SRP445476	SRX20759493	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003831	SRP445476	SRX20759532	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003868	SRP445476	SRX20759495	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003854	SRP445476	SRX20759509	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003863	SRP445476	SRX20759500	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003843	SRP445476	SRX20759520	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003833	SRP445476	SRX20759530	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003834	SRP445476	SRX20759529	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003832	SRP445476	SRX20759531	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003861	SRP445476	SRX20759502	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003864	SRP445476	SRX20759499	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR25003862	SRP445476	SRX20759501	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993536	SRP080796	SRX1994715	non_rnaseq	library_strategy=MNase-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993543	SRP080796	SRX1994722	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993537	SRP080796	SRX1994716	non_rnaseq	library_strategy=MNase-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993544	SRP080796	SRX1994723	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993539	SRP080796	SRX1994718	non_rnaseq	library_strategy=MNase-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993546	SRP080796	SRX1994725	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993541	SRP080796	SRX1994720	non_rnaseq	library_strategy=MNase-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993547	SRP080796	SRX1994726	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993538	SRP080796	SRX1994717	non_rnaseq	library_strategy=MNase-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993545	SRP080796	SRX1994724	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993542	SRP080796	SRX1994721	non_rnaseq	library_strategy=MNase-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR3993548	SRP080796	SRX1994727	non_rnaseq	library_strategy=ChIP-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683140	SRP220616	SRX14784276	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683141	SRP220616	SRX14784275	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683134	SRP220616	SRX14784282	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683135	SRP220616	SRX14784281	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683136	SRP220616	SRX14784280	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683137	SRP220616	SRX14784279	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683138	SRP220616	SRX14784278	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683139	SRP220616	SRX14784277	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683130	SRP220616	SRX14784286	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683131	SRP220616	SRX14784285	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683132	SRP220616	SRX14784284	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+SRR18683133	SRP220616	SRX14784283	non_rnaseq	library_strategy=Bisulfite-Seq in SRA: not RNA-seq (mixed with RNA-seq runs of the same study)
+DRR201583	DRP006712	DRX191983	non_rnaseq	TREseq (cap/cap-less fractions, no poly(A) selection; original paper ueno2021changes p.10); registered in SRA as RNA-Seq
+DRR201584	DRP006712	DRX191984	non_rnaseq	TREseq (cap/cap-less fractions, no poly(A) selection; original paper ueno2021changes p.10); registered in SRA as RNA-Seq
+DRR201585	DRP006712	DRX191985	non_rnaseq	TREseq (cap/cap-less fractions, no poly(A) selection; original paper ueno2021changes p.10); registered in SRA as RNA-Seq
+DRR201586	DRP006712	DRX191986	non_rnaseq	TREseq (cap/cap-less fractions, no poly(A) selection; original paper ueno2021changes p.10); registered in SRA as RNA-Seq
+SRR10539023	SRP233355	SRX7222846	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539040	SRP233355	SRX7222829	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539044	SRP233355	SRX7222825	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539045	SRP233355	SRX7222824	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539037	SRP233355	SRX7222832	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539039	SRP233355	SRX7222830	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539024	SRP233355	SRX7222845	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539041	SRP233355	SRX7222828	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539043	SRP233355	SRX7222826	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539046	SRP233355	SRX7222823	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539025	SRP233355	SRX7222844	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539026	SRP233355	SRX7222843	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539038	SRP233355	SRX7222831	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539027	SRP233355	SRX7222842	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539028	SRP233355	SRX7222841	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539029	SRP233355	SRX7222840	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539034	SRP233355	SRX7222835	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
+SRR10539042	SRP233355	SRX7222827	non_rnaseq	small RNA-seq (NEBNext Small RNA Library Prep per the SRA design description; mean 22-24 bp)
